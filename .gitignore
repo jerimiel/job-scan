@@ -1,4 +1,6 @@
-*.csv
-*.json
-*.xlsx
+data/
 __pycache__/
+*.pyc
+.deps_ok
+*.xlsx
+*.db
